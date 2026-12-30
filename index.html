@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>مفاجأة لريهام العشيري ✨</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+--bg1: #0f172a;
+--bg2: #1e1b4b;
+--pink: #f43f5e;
+--cyan: #38bdf8;
+--gold: #fbbf24;
+--glass: rgba(255, 255, 255, 0.08);
+--border: rgba(255, 255, 255, 0.16);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+font-family: 'Cairo', sans-serif;
+min-height: 100vh;
+background: radial-gradient(circle at top right, #312e81 0%, var(--bg1) 45%, #090d16 100%);
+color: #f8fafc;
+display: grid;
+place-items: center;
+padding: 18px;
+overflow-x: hidden;
+position: relative;
+}
+
+/* خلفية نجوم متحركة */
+.bg-glow {
+position: fixed;
+width: 320px;
+height: 320px;
+border-radius: 50%;
+filter: blur(90px);
+opacity: 0.35;
+z-index: 0;
+pointer-events: none;
+}
+.g1 { background: #0ea5e9; top: -80px; right: -60px; }
+.g2 { background: #f43f5e; bottom: -80px; left: -60px; }
+
+.floating {
+position: fixed;
+bottom: -40px;
+font-size: 20px;
+pointer-events: none;
+z-index: 1;
+animation: rise linear forwards;
+}
+
+@keyframes rise {
+0% { transform: translateY(0) scale(0.8) rotate(0deg); opacity: 0; }
+15% { opacity: 1; }
+100% { transform: translateY(-110vh) scale(1.25) rotate(25deg); opacity: 0; }
+}
+
+/* شاشة البداية */
+.intro {
+position: fixed;
+inset: 0;
+background: radial-gradient(circle at center, #1e1b4b, #090d16);
+display: grid;
+place-items: center;
+z-index: 20;
+transition: opacity 0.6s ease, visibility 0.6s ease;
+padding: 20px;
+text-align: center;
+}
+
+.intro.hide {
+opacity: 0;
+visibility: hidden;
+}
+
+.gift-btn {
+background: linear-gradient(135deg, #f43f5e, #ec4899, #8b5cf6);
+border: none;
+color: #fff;
+padding: 18px 34px;
+border-radius: 999px;
+font-family: 'Cairo', sans-serif;
+font-size: 1.2rem;
+font-weight: 800;
+cursor: pointer;
+box-shadow: 0 12px 35px rgba(244, 63, 94, 0.45);
+animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+0%, 100% { transform: scale(1); }
+50% { transform: scale(1.06); }
+}
+
+/* الكارت الرئيسي */
+.card {
+width: 100%;
+max-width: 520px;
+background: var(--glass);
+border: 1px solid var(--border);
+backdrop-filter: blur(18px);
+border-radius: 30px;
+padding: 28px 22px;
+text-align: center;
+position: relative;
+z-index: 2;
+box-shadow: 0 25px 70px rgba(0, 0, 0, 0.45);
+}
+
+.top-pill {
+display: inline-flex;
+align-items: center;
+gap: 8px;
+background: rgba(56, 189, 248, 0.15);
+border: 1px solid rgba(56, 189, 248, 0.35);
+color: #bae6fd;
+padding: 7px 16px;
+border-radius: 999px;
+font-size: 0.9rem;
+font-weight: 700;
+margin-bottom: 14px;
+}
+
+h1 {
+font-size: clamp(1.6rem, 5vw, 2.2rem);
+font-weight: 900;
+background: linear-gradient(90deg, #fff, #7dd3fc, #fda4af);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+line-height: 1.3;
+}
+
+.year-badge {
+font-size: clamp(2.4rem, 7vw, 3.3rem);
+font-weight: 900;
+color: var(--gold);
+text-shadow: 0 0 22px rgba(251, 191, 36, 0.45);
+margin: 4px 0 10px;
+}
+
+/* خط نبض القلب */
+.ecg {
+width: 100%;
+height: 54px;
+margin: 4px 0 14px;
+}
+.ecg path {
+fill: none;
+stroke: #38bdf8;
+stroke-width: 3;
+stroke-linecap: round;
+stroke-linejoin: round;
+stroke-dasharray: 420;
+stroke-dashoffset: 420;
+animation: beat 2.6s linear infinite;
+}
+@keyframes beat {
+0% { stroke-dashoffset: 420; }
+70% { stroke-dashoffset: 0; }
+100% { stroke-dashoffset: 0; opacity: 0.4; }
+}
+
+/* العداد التنازلي */
+.countdown {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 8px;
+margin: 10px 0 18px;
+}
+.box {
+background: rgba(255, 255, 255, 0.07);
+border: 1px solid rgba(255, 255, 255, 0.12);
+border-radius: 16px;
+padding: 10px 4px;
+}
+.box span {
+display: block;
+font-size: 1.25rem;
+font-weight: 800;
+color: #fde68a;
+}
+.box small {
+font-size: 0.72rem;
+color: #cbd5e1;
+}
+
+/* الرسالة */
+.msg-box {
+background: rgba(15, 23, 42, 0.55);
+border: 1px solid rgba(255, 255, 255, 0.12);
+border-radius: 22px;
+padding: 18px 16px;
+line-height: 1.9;
+font-size: 1.02rem;
+color: #f1f5f9;
+margin-bottom: 16px;
+}
+
+.msg-tag {
+margin-top: 10px;
+font-size: 0.9rem;
+color: #fda4af;
+font-weight: 700;
+}
+
+/* الرسالة السرية */
+.secret-wrap {
+margin-top: 12px;
+display: none;
+background: rgba(244, 63, 94, 0.14);
+border: 1px dashed rgba(253, 164, 175, 0.55);
+border-radius: 18px;
+padding: 14px;
+color: #ffe4e6;
+font-size: 0.98rem;
+line-height: 1.8;
+}
+.secret-wrap.show { display: block; animation: fadeIn 0.4s ease; }
+
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(8px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+.actions {
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+justify-content: center;
+margin-top: 10px;
+}
+
+.btn {
+font-family: 'Cairo', sans-serif;
+border: none;
+border-radius: 14px;
+padding: 11px 18px;
+font-size: 0.95rem;
+font-weight: 700;
+cursor: pointer;
+transition: transform 0.15s ease;
+}
+.btn:active { transform: scale(0.95); }
+
+.btn-main {
+background: linear-gradient(135deg, #0ea5e9, #3b82f6);
+color: #fff;
+box-shadow: 0 8px 22px rgba(14, 165, 233, 0.35);
+}
+.btn-pink {
+background: linear-gradient(135deg, #f43f5e, #ec4899);
+color: #fff;
+box-shadow: 0 8px 22px rgba(244, 63, 94, 0.35);
+}
+.btn-soft {
+background: rgba(255, 255, 255, 0.12);
+color: #f8fafc;
+border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.footer {
+margin-top: 20px;
+font-size: 0.88rem;
+color: #cbd5e1;
+}
+</style>
+</head>
+<body>
+<div class="bg-glow g1"></div>
+<div class="bg-glow g2"></div>
+
+<!-- شاشة البداية -->
+<div class="intro" id="intro">
+<div>
+<p style="font-size: 3.5rem; margin-bottom: 10px;">🩺💙✨</p>
+<h2 style="font-size: 1.5rem; margin-bottom: 18px;">فيه مفاجأة صغيرة لـ ريهام العشيري</h2>
+<button class="gift-btn" id="openBtn" type="button">افتحي المفاجأة 🎁</button>
+</div>
+</div>
+
+<!-- المحتوى الرئيسي -->
+<main class="card">
+<div class="top-pill">
+<span>🩺</span>
+<span>أحلى ممرضة في المستقبل</span>
+<span>💙</span>
+</div>
+
+<h1>كل سنة وأنتِ طيبة يا ريهام ✨</h1>
+<div class="year-badge">2027 🎉</div>
+
+<!-- خط نبض القلب -->
+<svg class="ecg" viewBox="0 0 400 60" aria-hidden="true">
+<path d="M0 30 L90 30 L110 10 L130 52 L150 22 L168 38 L185 30 L270 30 L290 12 L310 50 L330 24 L348 30 L400 30" />
+</svg>
+
+<!-- العداد التنازلي -->
+<div class="countdown" id="countdown">
+<div class="box"><span id="days">00</span><small>يوم</small></div>
+<div class="box"><span id="hours">00</span><small>ساعة</small></div>
+<div class="box"><span id="mins">00</span><small>دقيقة</small></div>
+<div class="box"><span id="secs">00</span><small>ثانية</small></div>
+</div>
+
+<div class="msg-box">
+<p id="wishText">
+يا رب سنة 2027 تكون سنة ضحك ونجاح وأيام حلوة شبهك بالظبط 🌷، وتبقي دايمًا أشطر واحدة في دفعتك وألطف ممرضة في الدنيا 🩺💙.
+</p>
+<p class="msg-tag" id="wishTag">من القلب.. سنة جديدة سعيدة عليكِ 🎆</p>
+</div>
+
+<div class="actions">
+<button class="btn btn-main" id="swapBtn" type="button">رسالة تانية 💌</button>
+<button class="btn btn-pink" id="partyBtn" type="button">احتفال وقلوب 🎉</button>
+<button class="btn btn-soft" id="secretBtn" type="button">رسالة سرية 🤫</button>
+</div>
+
+<div class="secret-wrap" id="secretBox">
+بصراحة؟ وجودك في المدرسة بيفرق وبيخلي الأيام أخف، وبتمنالك من كل قلبي تحققي كل اللي بتحلمي بيه في 2027 وتفضلي دايمًا منوّرة 🤍✨
+</div>
+
+<p class="footer">معمولة مخصوص لـ ريهام العشيري — من يوسف 💙</p>
+</main>
+
+<script>
+const wishes = [
+{
+text: "يا رب سنة 2027 تكون سنة ضحك ونجاح وأيام حلوة شبهك بالظبط 🌷، وتبقي دايمًا أشطر واحدة في دفعتك وألطف ممرضة في الدنيا 🩺💙.",
+tag: "من القلب.. سنة جديدة سعيدة عليكِ 🎆"
+},
+{
+text: "عقبال ما نشوفك لابسة البالطو الأبيض ومحققة كل اللي نفسك فيه، ويكون 2027 وش السعد عليكي في الدراسة وفي كل حاجة 🤍✨.",
+tag: "ممرضتنا الشاطرة 🌟"
+},
+{
+text: "كل سنة وأنتِ بخير وفرحانة دايمًا، ومتخليش تعب المذاكرة ياخد من ضحكتك الحلوة.. لسه الأيام الجاية أحلى بكتير 😊💐.",
+tag: "سنة مليانة إنجازات وطاقة حلوة 🚀"
+}
+ ];
+
+let idx = 0;
+const wishText = document.getElementById("wishText");
+const wishTag = document.getElementById("wishTag");
+
+function floatIcons(count = 16) {
+const icons = ["💙", "✨", "🩺", "🎉", "🤍", "🌸", "🎆", "💊"];
+for (let i = 0; i < count; i++) {
+const el = document.createElement("span");
+el.className = "floating";
+el.textContent = icons[Math.floor(Math.random() * icons.length)];
+el.style.left = Math.random() * 96 + "vw";
+el.style.fontSize = (18 + Math.random() * 18) + "px";
+el.style.animationDuration = (3.5 + Math.random() * 3.5) + "s";
+document.body.appendChild(el);
+setTimeout(() => el.remove(), 7000);
+}
+}
+
+document.getElementById("openBtn").addEventListener("click", () => {
+document.getElementById("intro").classList.add("hide");
+floatIcons(26);
+});
+
+document.getElementById("swapBtn").addEventListener("click", () => {
+idx = (idx + 1) % wishes.length;
+wishText.textContent = wishes[idx].text;
+wishTag.textContent = wishes[idx].tag;
+floatIcons(8);
+});
+
+document.getElementById("partyBtn").addEventListener("click", () => floatIcons(30));
+
+document.getElementById("secretBtn").addEventListener("click", () => {
+document.getElementById("secretBox").classList.toggle("show");
+floatIcons(12);
+});
+
+// عداد تنازلي لـ 1 يناير 2027
+function updateCountdown() {
+const target = new Date("2027-01-01T00:00:00").getTime();
+const now = Date.now();
+const diff = Math.max(0, target - now);
+
+const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+const m = Math.floor((diff / (1000 * 60)) % 60);
+const s = Math.floor((diff / 1000) % 60);
+
+document.getElementById("days").textContent = String(d).padStart(2, "0");
+document.getElementById("hours").textContent = String(h).padStart(2, "0");
+document.getElementById("mins").textContent = String(m).padStart(2, "0");
+document.getElementById("secs").textContent = String(s).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+</script>
+</body>
+</html>
